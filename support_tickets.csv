@@ -1,0 +1,26 @@
+ticket,category
+Unable to login to account,Login Issue
+Forgot my password,Login Issue
+Password reset link not working,Login Issue
+Account locked after multiple failed attempts,Login Issue
+Cannot access my profile,Login Issue
+Payment failed during checkout,Payment Issue
+Double payment deducted,Payment Issue
+Refund not received,Payment Issue
+Card charged but order not placed,Payment Issue
+Unable to complete transaction,Payment Issue
+Website loading very slowly,Performance Issue
+Dashboard takes too long to load,Performance Issue
+Application response is slow,Performance Issue
+System lagging during peak hours,Performance Issue
+Page not loading properly,Performance Issue
+Application crashes on startup,Bug Report
+Unexpected error while uploading file,Bug Report
+App freezes after clicking submit,Bug Report
+Error message displayed on dashboard,Bug Report
+Feature not working as expected,Bug Report
+Need help updating profile,Account Management
+How to change email address,Account Management
+Unable to update personal details,Account Management
+Need assistance with account settings,Account Management
+Want to delete my account,Account Management
